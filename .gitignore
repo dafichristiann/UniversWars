@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.apk
+naruto/
+module untuk tugas/
+.DS_Store
+Thumbs.db

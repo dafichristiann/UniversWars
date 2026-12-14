@@ -1,0 +1,145 @@
+@font-face {
+  font-family: 'Paytone One';
+  src: url('/assets/fonts/PaytoneOne-RegularEN.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bc-bg: #1b1713;
+  --bc-cream: #fff6df;
+  --bc-parchment: #f5e6c4;
+  --bc-border: #3a2614;
+  --bc-gold: #ffcc00;
+  --bc-gold-dark: #c97a00;
+  --bc-orange: #ff7b00;
+  --bc-blue: #1d4ed8;
+  --bc-green: #15803d;
+  --bc-red: #dc2626;
+  --bc-text-dark: #2c1b0e;
+  --bc-text-light: #fffbeb;
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bc-bg);
+  color: var(--bc-text-light);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+button:not(:disabled),
+a[href],
+[role='button']:not([aria-disabled='true']) {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid #ffcc00;
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: 'Paytone One', system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Tactile Battle-Cats-inspired chunky buttons (WCAG AA contrast + 44px min tap target) */
+.bc-btn {
+  min-height: 44px;
+  background: linear-gradient(180deg, #ffd83b 0%, #f59e0b 65%, #d97706 100%);
+  border: 3px solid #3a2614;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.55), 0 4px 0 #3a2614;
+  color: #2c1b0e;
+  border-radius: 12px;
+  font-weight: 800;
+  transition: transform 0.07s ease, filter 0.1s ease;
+}
+
+.bc-btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.bc-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 1px 0 #3a2614;
+}
+
+.bc-btn:disabled {
+  opacity: 0.55;
+  filter: grayscale(0.7);
+}
+
+.bc-btn-red {
+  background: linear-gradient(180deg, #dc2626 0%, #b91c1c 70%, #991b1b 100%);
+  color: #ffffff;
+  text-shadow: 0 2px 0 #450a0a;
+}
+
+.bc-btn-blue {
+  background: linear-gradient(180deg, #1d4ed8 0%, #1e40af 70%, #1e3a8a 100%);
+  color: #ffffff;
+  text-shadow: 0 2px 0 #172554;
+}
+
+.bc-btn-green {
+  background: linear-gradient(180deg, #15803d 0%, #166534 70%, #14532d 100%);
+  color: #ffffff;
+  text-shadow: 0 2px 0 #052e16;
+}
+
+.bc-btn-dark {
+  background: linear-gradient(180deg, #475569 0%, #334155 70%, #1e293b 100%);
+  color: #f8fafc;
+  text-shadow: 0 1px 0 #0f172a;
+}
+
+.bc-panel {
+  background: linear-gradient(180deg, #fff8e7 0%, #f3e2bc 100%);
+  border: 3px solid #3a2614;
+  box-shadow: 0 6px 0 rgba(58, 38, 20, 0.7), 0 12px 24px rgba(0, 0, 0, 0.45);
+  border-radius: 16px;
+  color: #2c1b0e;
+}
+
+.bc-panel-dark {
+  background: linear-gradient(180deg, #27221d 0%, #171411 100%);
+  border: 3px solid #4a3520;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+  border-radius: 14px;
+  color: #fffbeb;
+}
+
+.bc-pill {
+  background: rgba(20, 16, 12, 0.88);
+  border: 2.5px solid #6b4c2a;
+  border-radius: 999px;
+  color: #fffbeb;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
